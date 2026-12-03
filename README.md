@@ -27,6 +27,7 @@
 ![Katalon Studio](https://img.shields.io/badge/Katalon_Studio-00C389?style=for-the-badge&logo=katalon&logoColor=white)
 ![Apache Groovy](https://img.shields.io/badge/Apache_Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
 ![Appium](https://img.shields.io/badge/Appium-41BDF5?style=for-the-badge&logo=appium&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 
 ### Programming and Physics Projects
 
