@@ -1,6 +1,6 @@
 # Hello there, I'm Syauqi! 👋
 
-**QA Automation Engineer** at a major state-owned bank in Indonesia, and a **freelance math and physics tutor**. I majored in applied physics, started with zero programming experience, and switched careers into tech.
+**QA Automation Engineer** for banking industry in Indonesia, and a **freelance math and physics tutor**. I majored in applied physics, started with zero programming experience, and switched careers into tech.
 
 ## What I Do
 
